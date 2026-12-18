@@ -2,14 +2,15 @@
   "name": "Agente Interativo",
   "short_name": "Agente",
   "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#0ea5e9",
   "icons": [
     {
-      "src": "icon.png?v=2",
+      "src": "./robo-v3.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
       "purpose": "any"
     }
   ]
