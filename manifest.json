@@ -1,6 +1,6 @@
 {
-  "name": "Agente Interativo",
-  "short_name": "Agente",
+  "name": "Bibo",
+  "short_name": "Bibo",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
@@ -8,7 +8,7 @@
   "theme_color": "#0ea5e9",
   "icons": [
     {
-      "src": "./robo-v3.png",
+      "src": "./robo-v4.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
